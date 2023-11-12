@@ -1,4 +1,6 @@
 
+This is how to use Rename Cities
+
 # Renaming
 
 1. Click on the star icon<br>
