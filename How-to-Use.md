@@ -14,10 +14,11 @@
 4. Type in the name you want and click the confirm button and you should be done!<br>
 ![image](https://github.com/YaBoiWilhelm/Rename-Cities/assets/150612803/399d6b41-9324-4af6-91fe-3ae0dcd5a3a4)
 
-
-
-
 # Finding the Province ID 
+
+You can find the province ID by typing `tdebug` into the console (Opened by pressing `~`)<br>
+![image](https://github.com/YaBoiWilhelm/Rename-Cities/assets/150612803/059591f4-aa7b-4c1c-b629-d5cae892fc1e)
+
 
 
 
