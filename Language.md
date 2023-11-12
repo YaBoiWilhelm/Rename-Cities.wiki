@@ -29,3 +29,5 @@ By holding `Alt` and pressing a certain key you can use German umlauts
 * a -> ä
 
 You can use hold shift for the uppercase versions also
+
+(Credit to [niku](https://steamcommunity.com/id/alexanderfuesser) for finding this out)
